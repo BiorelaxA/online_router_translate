@@ -1,0 +1,10 @@
+{
+    "sft_data": {
+        "file_name": "../../../data_construct/output/magpie_train_gpt/reasoning/detect_sft_merged.json",
+        "columns": {
+            "prompt": "instruction",
+            "response": "output",
+            "system": "system"
+        }
+    }
+}

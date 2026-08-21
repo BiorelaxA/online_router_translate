@@ -1,0 +1,20 @@
+2026-08-20 10:57
+INPUT: /home/ma-user/work/dataset/zkyuan/KB_router/DeReA-hw-main/eval/translate/slang-KB.json
+TARGET: cot_result
+LABEL: Avg
+comet score: 0.7338291523489208
+LABEL: Figurative
+comet score: 0.6640292301142146
+LABEL: Without_Idiom
+comet score: 0.8036290702644497
+
+2026-08-21 17:18
+INPUT: /home/ma-user/work/dataset/zkyuan/KB_router/DeReA-hw-main/eval/translate/slang-KB.json
+TARGET: cot_result
+LABEL: Avg
+comet score: 0.7990710786991201
+LABEL: Figurative
+comet score: 0.7293293480103974
+LABEL: Without_Idiom
+comet score: 0.8688127866881673
+

@@ -1,0 +1,9 @@
+2026-08-18 16:45
+TARGET: cot_result
+LABEL: Avg
+comet score: 0.8441122287927671
+LABEL: Figurative
+comet score: 0.8171478597692741
+LABEL: Without_Idiom
+comet score: 0.8710765939812327
+

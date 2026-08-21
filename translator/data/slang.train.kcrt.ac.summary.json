@@ -1,0 +1,41 @@
+{
+  "builder_model": "gpt-5",
+  "prompt_version": "kcrt-builder-v6-full-positive-shared-translator-prompt",
+  "total_source_records": 30409,
+  "completed_source_records": 6000,
+  "pending_source_records": 24409,
+  "validation_ratio": 0.02,
+  "split_seed": 42,
+  "split_grouping": "normalized_source_text",
+  "variants": [
+    "A",
+    "C"
+  ],
+  "target_variant_ratio": {
+    "A": 2,
+    "C": 1
+  },
+  "train": {
+    "source_records": 5877,
+    "exported_source_records": 5876,
+    "dropped_source_records_for_exact_ratio": 1,
+    "examples": 8814,
+    "variant_counts": {
+      "A": 5876,
+      "C": 2938
+    },
+    "output": "/home/ma-user/work/dataset/zkyuan/KB_router/DeReA-hw-main/translator/data/slang.train.kcrt.ac.sft.jsonl"
+  },
+  "validation": {
+    "source_records": 123,
+    "exported_source_records": 122,
+    "dropped_source_records_for_exact_ratio": 1,
+    "examples": 183,
+    "variant_counts": {
+      "A": 122,
+      "C": 61
+    },
+    "output": "/home/ma-user/work/dataset/zkyuan/KB_router/DeReA-hw-main/translator/data/slang.validation.kcrt.ac.sft.jsonl"
+  },
+  "audit_output": "/home/ma-user/work/dataset/zkyuan/KB_router/DeReA-hw-main/translator/data/slang.train.kcrt.ac.audit.jsonl"
+}

@@ -1,0 +1,173 @@
+2026-08-21 15:25
+INPUT: /home/ma-user/work/dataset/zkyuan/KB_router/DeReA-hw-main/eval/translate/slang_testset_online_en_zh_lora.json
+TARGET: final_translation
+LABEL: Avg
+comet score: 0.7251749301536216
+LABEL: Figurative
+comet score: 0.7251749301536216
+LABEL: Without_Idiom
+comet score: N/A (no samples)
+
+2026-08-21 15:27
+INPUT: /home/ma-user/work/dataset/zkyuan/KB_router/DeReA-hw-main/eval/translate/slang_testset_online_en_zh_lora.json
+TARGET: direct_8B
+LABEL: Avg
+comet score: 0.7766465828857014
+LABEL: Figurative
+comet score: 0.7766465828857014
+LABEL: Without_Idiom
+comet score: N/A (no samples)
+
+2026-08-21 15:33
+INPUT: /home/ma-user/work/dataset/zkyuan/KB_router/DeReA-hw-main/eval/translate/slang_testset_online_en_zh_lora.json
+TARGET: c0
+LABEL: Avg
+comet score: 0.7609134143248628
+LABEL: Figurative
+comet score: 0.7609134143248628
+LABEL: Without_Idiom
+comet score: N/A (no samples)
+
+2026-08-21 15:34
+INPUT: /home/ma-user/work/dataset/zkyuan/KB_router/DeReA-hw-main/eval/translate/slang_testset_online_en_zh_lora.json
+TARGET: final_translation
+LABEL: Avg
+comet score: 0.7328088969209504
+LABEL: Figurative
+comet score: 0.7328088969209504
+LABEL: Without_Idiom
+comet score: N/A (no samples)
+
+2026-08-21 15:37
+INPUT: /home/ma-user/work/dataset/zkyuan/KB_router/DeReA-hw-main/eval/translate/slang_testset_online_en_zh_lora.json
+TARGET: final_translation
+LABEL: Avg
+comet score: 0.6663977724058147
+LABEL: Figurative
+comet score: 0.6663977724058147
+LABEL: Without_Idiom
+comet score: N/A (no samples)
+
+2026-08-21 15:38
+INPUT: /home/ma-user/work/dataset/zkyuan/KB_router/DeReA-hw-main/eval/translate/slang_testset_online_en_zh_lora.json
+TARGET: c0
+LABEL: Avg
+comet score: 0.6833030533721837
+LABEL: Figurative
+comet score: 0.6733743808103773
+LABEL: Without_Idiom
+comet score: 0.8245023998595377
+
+2026-08-21 15:39
+INPUT: /home/ma-user/work/dataset/zkyuan/KB_router/DeReA-hw-main/eval/translate/slang_testset_online_en_zh_lora.json
+TARGET: final_translation
+LABEL: Avg
+comet score: 0.6881676010496315
+LABEL: Figurative
+comet score: 0.6664115937723629
+LABEL: Without_Idiom
+comet score: 0.8180760867320575
+
+2026-08-21 15:43
+INPUT: /home/ma-user/work/dataset/zkyuan/KB_router/DeReA-hw-main/eval/translate/slang_testset_online_en_zh_lora.json
+TARGET: final_translation
+LABEL: Avg
+comet score: 0.7239399449067094
+LABEL: Figurative
+comet score: 0.6664115937723629
+LABEL: Without_Idiom
+comet score: 0.8069572343002632
+
+2026-08-21 15:45
+INPUT: /home/ma-user/work/dataset/zkyuan/KB_router/DeReA-hw-main/eval/translate/slang_testset_online_en_zh_lora.json
+TARGET: c0
+LABEL: Avg
+comet score: 0.7366017577304869
+LABEL: Figurative
+comet score: 0.6733743808103773
+LABEL: Without_Idiom
+comet score: 0.7998291343946452
+
+------------------------------------------------
+
+2026-08-21 16:46
+INPUT: /home/ma-user/work/dataset/zkyuan/KB_router/DeReA-hw-main/eval/translate/LoML_lora_en_zh_new.json
+TARGET: direct_8B
+LABEL: Avg
+comet score: 0.7784954563962035
+LABEL: Figurative
+comet score: 0.7784954563962035
+LABEL: Without_Idiom
+comet score: N/A (no samples)
+
+2026-08-21 16:47
+INPUT: /home/ma-user/work/dataset/zkyuan/KB_router/DeReA-hw-main/eval/translate/LoML_lora_en_zh_new.json
+TARGET: final_translation
+LABEL: Avg
+comet score: 0.7371050927604662
+LABEL: Figurative
+comet score: 0.7371050927604662
+LABEL: Without_Idiom
+comet score: N/A (no samples)
+----------------------------------------------------------------
+2026-08-21 16:51
+INPUT: /home/ma-user/work/dataset/zkyuan/KB_router/DeReA-hw-main/eval/translate/slang_lora_en_zh_new.json
+TARGET: final_translation
+LABEL: Avg
+comet score: 0.818883672380601
+LABEL: Figurative
+comet score: 0.7396920598999378
+LABEL: Without_Idiom
+comet score: 0.8980752738393639
+
+2026-08-21 16:53
+INPUT: /home/ma-user/work/dataset/zkyuan/KB_router/DeReA-hw-main/eval/translate/slang_lora_en_zh_new.json
+TARGET: direct_8B
+LABEL: Avg
+comet score: 0.8416524482186097
+LABEL: Figurative
+comet score: 0.7818569797568595
+LABEL: Without_Idiom
+comet score: 0.9014479035148683
+
+2026-08-21 16:55
+INPUT: /home/ma-user/work/dataset/zkyuan/KB_router/DeReA-hw-main/eval/translate/slang_lora_en_zh_new.json
+TARGET: c0
+LABEL: Avg
+comet score: 0.8269971345645794
+LABEL: Figurative
+comet score: 0.7638366694931567
+LABEL: Without_Idiom
+comet score: 0.8901575862945438
+
+------------------------------------------2026-08-21 17:03
+INPUT: /home/ma-user/work/dataset/zkyuan/KB_router/DeReA-hw-main/eval/translate/slang_lora_en_zh_new.json
+TARGET: c0
+LABEL: Avg
+comet score: 0.7958864652808162
+LABEL: Figurative
+comet score: 0.7275802687058446
+LABEL: Without_Idiom
+comet score: 0.8641926538893054
+
+2026-08-21 17:04
+INPUT: /home/ma-user/work/dataset/zkyuan/KB_router/DeReA-hw-main/eval/translate/slang_lora_en_zh_new.json
+TARGET: final_translation
+LABEL: Avg
+comet score: 0.8052602233070234
+LABEL: Figurative
+comet score: 0.7376416147203133
+LABEL: Without_Idiom
+comet score: 0.872878824679108
+
+2026-08-21 17:18
+INPUT: /home/ma-user/work/dataset/zkyuan/KB_router/DeReA-hw-main/eval/translate/slang-KB.json
+TARGET: cot_result
+LABEL: Avg
+comet score: 0.7990710786991201
+LABEL: Figurative
+comet score: 0.7293293480103974
+LABEL: Without_Idiom
+comet score: 0.8688127866881673
+
+---------------------------------------------------------------

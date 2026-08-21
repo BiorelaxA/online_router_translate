@@ -1,0 +1,52 @@
+### model
+model_name_or_path: ./model/base/Qwen3-8B
+trust_remote_code: true
+
+### method
+stage: sft
+do_train: true
+finetuning_type: lora
+lora_target: all
+lora_rank: 16
+lora_alpha: 32
+lora_dropout: 0.05
+deepspeed: ./translator/train/deepspeed_zero3.json
+
+### dataset
+dataset_dir: ./translator/data
+# Idiom-only data exported at an exact 2A:1C ratio: context-correct A and
+# context-conflicting C. No `No slang` records or no-knowledge B examples.
+dataset: kcrt_ac_train
+eval_dataset: kcrt_ac_validation
+template: qwen3
+enable_thinking: false
+cutoff_len: 2048
+train_on_prompt: false
+overwrite_cache: true
+preprocessing_num_workers: 16
+dataloader_num_workers: 4
+
+### output
+output_dir: ./model/finetuned/qwen3_8b_kcrt_ac_lora_sft
+logging_steps: 10
+save_steps: 500
+plot_loss: true
+overwrite_output_dir: true
+save_only_model: false
+report_to: none
+
+### train
+per_device_train_batch_size: 2
+gradient_accumulation_steps: 16
+learning_rate: 1.0e-4
+num_train_epochs: 5.0
+lr_scheduler_type: cosine
+warmup_ratio: 0.05
+bf16: true
+ddp_timeout: 180000000
+resume_from_checkpoint: null
+
+### eval
+per_device_eval_batch_size: 2
+eval_strategy: steps
+eval_steps: 500

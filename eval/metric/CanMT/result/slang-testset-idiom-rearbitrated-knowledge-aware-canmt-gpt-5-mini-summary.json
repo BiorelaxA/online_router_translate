@@ -1,0 +1,84 @@
+{
+  "metric": "CanMT",
+  "judge_model": "gpt-5-mini",
+  "prompt_version": "canmt-public-prompts-v1",
+  "source_field": "sentence",
+  "reference_field": "direct_deepseek_v4_pro",
+  "csi_field": "idiom",
+  "source_language": "en",
+  "target_language": "zh",
+  "records": 1253,
+  "dimensions": [
+    "Contextual_Accuracy",
+    "Cultural_Adaptation",
+    "Fidelity",
+    "Functional_Equivalence",
+    "Naturalness"
+  ],
+  "candidates": {
+    "final_translation": {
+      "dimensions": {
+        "Contextual_Accuracy": {
+          "completed": 428,
+          "pending": 825,
+          "score_mean": 3.810747663551402
+        },
+        "Cultural_Adaptation": {
+          "completed": 428,
+          "pending": 825,
+          "score_mean": 4.098130841121495
+        },
+        "Fidelity": {
+          "completed": 428,
+          "pending": 825,
+          "score_mean": 4.130841121495327
+        },
+        "Functional_Equivalence": {
+          "completed": 428,
+          "pending": 825,
+          "score_mean": 3.985981308411215
+        },
+        "Naturalness": {
+          "completed": 428,
+          "pending": 825,
+          "score_mean": 4.329439252336448
+        }
+      },
+      "macro_score_mean": 4.0710280373831775,
+      "completed_evaluations": 2140,
+      "pending_evaluations": 4125
+    },
+    "direct_8B": {
+      "dimensions": {
+        "Contextual_Accuracy": {
+          "completed": 428,
+          "pending": 825,
+          "score_mean": 4.2266355140186915
+        },
+        "Cultural_Adaptation": {
+          "completed": 427,
+          "pending": 826,
+          "score_mean": 4.325526932084309
+        },
+        "Fidelity": {
+          "completed": 428,
+          "pending": 825,
+          "score_mean": 4.670560747663552
+        },
+        "Functional_Equivalence": {
+          "completed": 427,
+          "pending": 826,
+          "score_mean": 4.306791569086651
+        },
+        "Naturalness": {
+          "completed": 428,
+          "pending": 825,
+          "score_mean": 4.464953271028038
+        }
+      },
+      "macro_score_mean": 4.398893606776248,
+      "completed_evaluations": 2138,
+      "pending_evaluations": 4127
+    }
+  }
+}

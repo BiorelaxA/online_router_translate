@@ -1,0 +1,10 @@
+2026-08-18 16:55
+INPUT: eval/translate/online_eval_new.json
+TARGET: c0
+LABEL: Avg
+comet score: 0.8434926468734594
+LABEL: Figurative
+comet score: 0.8139202293499496
+LABEL: Without_Idiom
+comet score: 0.8730650669844575
+

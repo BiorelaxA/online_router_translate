@@ -1,0 +1,16 @@
+{
+  "kcrt_ac_train": {
+    "file_name": "slang.train.kcrt.ac.sft.jsonl",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "conversations"
+    }
+  },
+  "kcrt_ac_validation": {
+    "file_name": "slang.validation.kcrt.ac.sft.jsonl",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "conversations"
+    }
+  }
+}

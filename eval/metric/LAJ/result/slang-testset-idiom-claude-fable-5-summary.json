@@ -1,0 +1,21 @@
+{
+  "judge_model": "claude-fable-5",
+  "prompt_version": "laj-zh-reference-qc-v1",
+  "source_field": "sentence",
+  "reference_field": "direct_deepseek_v4_pro",
+  "records": 1253,
+  "candidates": {
+    "final_translation": {
+      "completed": 1253,
+      "pending": 0,
+      "q_score_mean": 4.854748603351955,
+      "c_score_mean": 5.2186751795690345
+    },
+    "direct_8B": {
+      "completed": 1253,
+      "pending": 0,
+      "q_score_mean": 5.704708699122107,
+      "c_score_mean": 6.0933758978451715
+    }
+  }
+}

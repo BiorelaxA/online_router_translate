@@ -1,0 +1,114 @@
+# =============================================================================
+# Secrets and local configuration
+# =============================================================================
+.env
+.env.*
+!.env.example
+!.env.template
+**/keys.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# =============================================================================
+# Python caches and environments
+# =============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.venv/
+venv/
+env/
+
+# Packaging and build output
+build/
+dist/
+*.egg-info/
+*.egg
+
+# =============================================================================
+# JavaScript / TypeScript
+# =============================================================================
+node_modules/
+.npm/
+.yarn/
+coverage/
+
+# =============================================================================
+# Models, checkpoints, and training artifacts
+#
+# The local model directory is hundreds of GB and cannot be stored in a normal
+# GitHub repository. Download instructions and model metadata belong in docs.
+# =============================================================================
+/model/
+**/checkpoint-*/
+**/global_step*/
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.onnx
+wandb/
+runs/
+
+# =============================================================================
+# Large, generated, or machine-local data
+# =============================================================================
+/data/8B_embedding/
+/data/online_memory/
+/data/udKB.json
+/data/magpie-corpus/*.jsonl
+/data/SlangDIT/slang.train.cot.jsonl
+
+# Generated datasets, indexes, and evaluation output
+/embedding/train/processed_dataset/
+/detect/data_construct/output/
+/eval/detect/result/
+*.faiss
+*.npy
+*.npz
+
+# =============================================================================
+# Runtime output and logs
+# =============================================================================
+/api_logs/
+*.log
+logs/
+tmp/
+temp/
+*.pid
+
+# Local databases and vector stores
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# =============================================================================
+# IDE, editor, and operating-system files
+# =============================================================================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Archives are normally generated release/download artifacts
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar

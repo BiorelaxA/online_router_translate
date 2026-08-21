@@ -1,0 +1,42 @@
+2026-08-20 11:35
+INPUT: /home/ma-user/work/dataset/zkyuan/KB_router/DeReA-hw-main/eval/detect/result/slang-testset-result-idiom-deepseek-v4-pro.json
+TARGET: direct_8B
+LABEL: Avg
+comet score: 0.8416524482186097
+LABEL: Figurative
+comet score: 0.7818569797568595
+LABEL: Without_Idiom
+comet score: 0.9014479035148683
+
+2026-08-20 11:42
+INPUT: /home/ma-user/work/dataset/zkyuan/KB_router/DeReA-hw-main/eval/translate/slang-testset-idiom-rearbitrated.json
+TARGET: direct_8B
+LABEL: Avg
+comet score: 0.7751654528277642
+LABEL: Figurative
+comet score: 0.7751654528277642
+LABEL: Without_Idiom
+comet score: N/A (no samples)
+
+2026-08-20 12:30
+INPUT: /home/ma-user/work/dataset/zkyuan/KB_router/DeReA-hw-main/eval/translate/slang-testset-idiom-rearbitrated-direct8b.json
+TARGET: final_translation
+LABEL: Avg
+comet score: 0.7757147983703628
+LABEL: Figurative
+comet score: 0.7757147983703628
+LABEL: Without_Idiom
+comet score: N/A (no samples)
+
+2026-08-20 15:07
+INPUT: /home/ma-user/work/dataset/zkyuan/KB_router/DeReA-hw-main/eval/translate/slang-testset-idiom-rearbitrated-knowledge-aware.json
+TARGET: final_translation
+LABEL: Avg
+comet score: 0.7462853616652066
+LABEL: Figurative
+comet score: 0.7462853616652066
+LABEL: Without_Idiom
+comet score: N/A (no samples)
+
+
+

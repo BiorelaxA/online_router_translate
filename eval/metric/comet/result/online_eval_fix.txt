@@ -1,0 +1,78 @@
+2026-08-18 18:08
+INPUT: /home/ma-user/work/dataset/zkyuan/KB_router/DeReA-hw-main/eval/translate/online_eval.json
+TARGET: final_translation
+LABEL: Avg
+comet score: 0.851804528818574
+LABEL: Figurative
+comet score: 0.8263322367686634
+LABEL: Without_Idiom
+comet score: 0.8772768226704856
+
+2026-08-18 18:09
+INPUT: /home/ma-user/work/dataset/zkyuan/KB_router/DeReA-hw-main/eval/translate/online_eval.json
+TARGET: c0
+LABEL: Avg
+comet score: 0.8444832918717879
+LABEL: Figurative
+comet score: 0.8113408118255379
+LABEL: Without_Idiom
+comet score: 0.877625803429951
+
+2026-08-17 15:08
+TARGET: cot_result
+LABEL: Avg
+comet score: 0.8625823895598567
+LABEL: Figurative
+comet score: 0.8442625169606172
+LABEL: Without_Idiom
+comet score: 0.880902264561764
+
+2026-08-17 15:09
+TARGET: direct_8b
+LABEL: Avg
+comet score: 0.8475484592045924
+LABEL: Figurative
+comet score: 0.8126269508701887
+LABEL: Without_Idiom
+comet score: 0.8824699735456659
+--------------------------------------------------2026-08-21 15:57
+INPUT: /home/ma-user/work/dataset/zkyuan/KB_router/DeReA-hw-main/eval/translate/LoML_lora_en_zh.json
+TARGET: c0
+LABEL: Avg
+comet score: 0.8423622767592586
+LABEL: Figurative
+comet score: 0.808917578153832
+LABEL: Without_Idiom
+comet score: 0.8758070051208023
+
+2026-08-21 15:58
+INPUT: /home/ma-user/work/dataset/zkyuan/KB_router/DeReA-hw-main/eval/translate/LoML_lora_en_zh.json
+TARGET: final_translation
+LABEL: Avg
+comet score: 0.8492766059415285
+LABEL: Figurative
+comet score: 0.8189734883086626
+LABEL: Without_Idiom
+comet score: 0.8795797267625498
+
+--------------------------------------------------
+2026-08-21 17:22
+INPUT: /home/ma-user/work/dataset/zkyuan/KB_router/DeReA-hw-main/eval/translate/LoML_new_lora_en_zh.json
+TARGET: final_translation
+LABEL: Avg
+comet score: 0.8497199577185535
+LABEL: Figurative
+comet score: 0.8199609252371529
+LABEL: Without_Idiom
+comet score: 0.8794789952825206
+
+2026-08-21 17:23
+INPUT: /home/ma-user/work/dataset/zkyuan/KB_router/DeReA-hw-main/eval/translate/LoML_new_lora_en_zh.json
+TARGET: direct_8B
+LABEL: Avg
+comet score: 0.8475484592045924
+LABEL: Figurative
+comet score: 0.8126269508701887
+LABEL: Without_Idiom
+comet score: 0.8824699735456659
+

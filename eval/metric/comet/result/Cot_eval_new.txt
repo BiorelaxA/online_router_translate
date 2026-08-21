@@ -1,0 +1,17 @@
+2026-08-17 15:08
+TARGET: cot_result
+LABEL: Avg
+comet score: 0.8625823895598567
+LABEL: Figurative
+comet score: 0.8442625169606172
+LABEL: Without_Idiom
+comet score: 0.880902264561764
+
+2026-08-17 15:09
+TARGET: direct_8b
+LABEL: Avg
+comet score: 0.8475484592045924
+LABEL: Figurative
+comet score: 0.8126269508701887
+LABEL: Without_Idiom
+comet score: 0.8824699735456659
